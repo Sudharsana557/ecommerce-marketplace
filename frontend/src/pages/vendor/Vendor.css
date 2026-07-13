@@ -1,0 +1,141 @@
+.vendor-form-page {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.vendor-form-page h1 {
+  font-size: 1.8rem;
+  margin-bottom: 32px;
+}
+
+.vendor-form-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+}
+
+.image-upload {
+  margin-bottom: 20px;
+}
+
+.image-upload-area {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  text-align: center;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+}
+
+.image-upload-area:hover {
+  border-color: var(--primary);
+  background: rgba(124, 58, 237, 0.05);
+}
+
+.image-upload-area input[type="file"] {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.image-upload-area .icon {
+  font-size: 2.5rem;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.image-upload-area p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.image-preview {
+  margin-top: 16px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  max-height: 200px;
+}
+
+.image-preview img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+}
+
+.manage-products-page h1 {
+  font-size: 1.8rem;
+  margin-bottom: 24px;
+}
+
+.manage-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.product-manage-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.product-manage-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  transition: all var(--transition-normal);
+  animation: fadeIn 0.4s ease;
+}
+
+.product-manage-card:hover {
+  border-color: var(--border-hover);
+}
+
+.product-manage-img {
+  width: 80px;
+  height: 80px;
+  border-radius: var(--radius-md);
+  background: var(--bg-glass);
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-manage-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-manage-info {
+  flex: 1;
+}
+
+.product-manage-info h3 {
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.product-manage-info .meta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.product-manage-actions {
+  display: flex;
+  gap: 8px;
+}
