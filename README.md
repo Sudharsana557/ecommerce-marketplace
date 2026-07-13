@@ -116,14 +116,6 @@ npm install
 
 Create a `.env` file inside the backend folder.
 
-```env
-PORT=5000
-MONGO_URI=mongodb://localhost:27017/marketplace
-JWT_SECRET=your_secret_key
-FROM_NAME=e-com Marketplace
-FROM_EMAIL=noreply@ecomm.test
-```
-
 ---
 
 ## ▶️ Run Backend
@@ -198,9 +190,7 @@ Add screenshots of:
 
 **Sudharsanam P**
 
-GitHub: https://github.com/yourusername
-
-LinkedIn: https://linkedin.com/in/yourprofile
+GitHub: https://github.com/Sudharsana557
 
 ---
 
